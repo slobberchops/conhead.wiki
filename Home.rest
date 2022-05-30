@@ -5,3 +5,4 @@ This is the current set of things that should be in ``conhead`` for it to become
 -   **DONE:** Current date field.
 -   **DONE:** Delete template functionality. So that one can remove all the header... and put a new one in its place!
 -   **DONE:** Ability to specify a directory and update headers for all matching files.
+-   Get something on readthedocs maybe?
